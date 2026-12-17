@@ -1,13 +1,13 @@
-﻿{
+{
   "name": "@omnedia/ngx-aurora",
   "description": "A simple component library to create a container with an aurora background.",
-  "version": "4.0.1",
-  "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0"
+  "exports": {
+    ".": "./src/public-api.ts"
   },
-  "dependencies": {
-    "tslib": "^2.3.0"
+  "version": "5.0.0",
+  "peerDependencies": {
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0"
   },
   "sideEffects": false,
   "keywords": [
